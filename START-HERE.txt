@@ -1,0 +1,9 @@
+HOTEL KRISHNA WEBSITE - DIRECT HTML VERSION
+
+1. Open this entire folder in VS Code.
+2. Open index.html.
+3. Right-click index.html and select "Open with Live Server".
+4. The website will open in your browser.
+
+You can also double-click index.html to open it directly.
+Keep the images folder beside index.html, otherwise photos will not appear.
